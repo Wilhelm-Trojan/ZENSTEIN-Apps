@@ -1,10 +1,12 @@
 # ZENSTEIN — Brand system
 
-The primary mark is a geometric gold Z on a dark rounded square. Use the original proportions and keep the border and clear space visible. The 192×192 PNGs are transparent outside their rounded-square backgrounds.
+The primary mark is the gold WT monogram (Wilhelm Trojan), framed by two concentric circles on a graphite rounded square. Preserve the proportions, ring spacing and clear space. Use the vector master for web interfaces and the PNG for raster-compatible uses. The 192×192 PNGs are transparent outside their rounded-square backgrounds.
 
 | File | Project | Accent |
 | --- | --- | --- |
-| logo.png | ZENSTEIN master mark / favicon | #E3C58A |
+| logo-wt.svg | ZENSTEIN vector master / favicon | #E3C58A |
+| logo-wt.png | ZENSTEIN raster master | #E3C58A |
+| logo.png | Compatibility alias of the WT raster master | #E3C58A |
 | print.png | Pocket Print | #E3C58A |
 | deutsch.png | Deutsch Trainer | #91B5EC |
 | kitchen.png | Country Kitchen | #EAA57D |

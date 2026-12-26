@@ -11,6 +11,7 @@ The primary mark is the gold WT monogram (Wilhelm Trojan), framed by two concent
 | deutsch.png | Deutsch Trainer | #91B5EC |
 | kitchen.png | Country Kitchen | #EAA57D |
 | rhythm.png | Rhythm | #87D6B0 |
+| shtil.png | Shtil | #F2C48D |
 | trading.png | Trading Manager | #B8A8EF |
 
 **Portal palette:** background #111318, surface #191D25, foreground #F4F2EE, secondary text #B9BDC6.
